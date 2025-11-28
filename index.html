@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Dayana Acosta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- Header Gráfico p5.js -->
+        <div id="canvas-container"></div>
+
+        <header class="cv-header">
+            <h1 class="name">Dayana Acosta</h1>
+            <h2 class="profession">Comunicadora Social y Periodista</h2>
+            <h3 class="sub-profession">Estudiante de Trabajo Social</h3>
+            
+            <div class="contact-info">
+                <span><i class="icon">📞</i> 323 418 1442</span>
+                <span class="separator">•</span>
+                <span><i class="icon">✉️</i> acostadayana452@gmail.com</span>
+            </div>
+        </header>
+
+        <div class="content-grid">
+            
+            <aside class="sidebar">
+                <section class="section profile-section">
+                    <h3 class="section-title">Resumen Profesional</h3>
+                    <p>
+                        Comunicadora y periodista con experiencia en radio, gestión de redes y creación de estrategias de experiencia del cliente. Profesional orientada a la creatividad, a la comunicación efectiva y al diseño de marca, actualmente desarrollando emprendimiento propio como comerciante independiente.
+                    </p>
+                </section>
+
+                <section class="section skills-section">
+                    <h3 class="section-title">Habilidades</h3>
+                    <ul class="skills-list">
+                        <li>Comunicación efectiva</li>
+                        <li>Gestión de redes sociales</li>
+                        <li>Creación de contenido</li>
+                        <li>Estrategias de experiencia del cliente</li>
+                        <li>Branding y diseño básico</li>
+                        <li>Organización y servicio al cliente</li>
+                        <li>Redacción y creatividad</li>
+                    </ul>
+                </section>
+
+                <section class="section education-section">
+                    <h3 class="section-title">Trayectoria Académica</h3>
+                    <div class="edu-item">
+                        <h4>Comunicación Social y Periodismo</h4>
+                    </div>
+                    <div class="edu-item">
+                        <h4>Estudiante de Trabajo Social</h4>
+                    </div>
+                </section>
+            </aside>
+
+            <main class="main-content">
+                <section class="section experience-section">
+                    <h3 class="section-title">Experiencia Laboral</h3>
+
+                    <div class="job-card">
+                        <h4 class="job-title">Comunity Manager</h4>
+                        <h5 class="company">Casino Mega Fortuna</h5>
+                        <ul class="job-details">
+                            <li>Gestión de redes sociales, diseño de contenido, interacción con clientes, análisis de métricas.</li>
+                            <li>Creación de estrategias digitales.</li>
+                            <li>Desarrollo de experiencias innovadoras para fortalecer la relación con el cliente.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-card">
+                        <h4 class="job-title">Asesora de Experiencias de Cliente</h4>
+                        <h5 class="company">Casino Mega Fortuna</h5>
+                        <ul class="job-details">
+                            <li>Diseño de dinámicas, activaciones y campañas para incrementar retención y satisfacción.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-card">
+                        <h4 class="job-title">Locutora / Productora</h4>
+                        <h5 class="company">Radio</h5>
+                        <ul class="job-details">
+                            <li>Conducción de programas, redacción de guiones, manejo de cabina, edición de audio.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-card">
+                        <h4 class="job-title">Comerciante Independiente</h4>
+                        <h5 class="company">Actualidad</h5>
+                        <ul class="job-details">
+                            <li>Desarrollo de marca propia, ventas, diseño de contenido, atención al cliente.</li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+
+        </div>
+
+        <footer class="cv-footer">
+            <button id="print-btn" class="no-print">Descargar / Imprimir PDF</button>
+        </footer>
+    </div>
+
+    <script src="sketch.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

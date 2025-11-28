@@ -1,0 +1,276 @@
+:root {
+    --bg-color: #fdf5e6; /* Old Lace */
+    --paper-color: #f4e4bc;
+    --text-color: #2c241b;
+    --accent-color: #556b2f; /* Dark Olive Green */
+    --accent-secondary: #8b4513; /* Saddle Brown */
+    --border-color: #d2b48c;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Cormorant Garamond', serif;
+    --font-fancy: 'Cinzel', serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e6dcc3; /* Background outside the paper */
+    color: var(--text-color);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-size: 18px;
+}
+
+.main-container {
+    background-color: var(--bg-color);
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #c0a080;
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+/* Header Styles */
+#canvas-container {
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.cv-header {
+    text-align: center;
+    padding: 2rem 2rem 1rem;
+    border-bottom: 1px double var(--border-color);
+    position: relative;
+}
+
+.cv-header::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 2px;
+    background: var(--accent-secondary);
+    margin: 1rem auto 0;
+}
+
+.name {
+    font-family: var(--font-fancy);
+    font-size: 3.5rem;
+    color: var(--accent-secondary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+    line-height: 1.1;
+}
+
+.profession {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    font-style: italic;
+    margin-bottom: 0.2rem;
+}
+
+.sub-profession {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    color: #665;
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+.contact-info {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    color: var(--text-color);
+    margin-top: 1rem;
+}
+
+.separator {
+    margin: 0 10px;
+    color: var(--accent-color);
+}
+
+/* Layout Grid */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+/* Section Styles */
+.section {
+    margin-bottom: 2.5rem;
+}
+
+.section-title {
+    font-family: var(--font-fancy);
+    font-size: 1.4rem;
+    color: var(--accent-color);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    padding-right: 1rem;
+    border-right: 1px dashed var(--border-color);
+}
+
+.profile-section p {
+    text-align: justify;
+    font-size: 1.05rem;
+}
+
+.skills-list {
+    list-style: none;
+}
+
+.skills-list li {
+    margin-bottom: 0.5rem;
+    position: relative;
+    padding-left: 1.2rem;
+}
+
+.skills-list li::before {
+    content: '❧';
+    position: absolute;
+    left: 0;
+    color: var(--accent-secondary);
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+.edu-item {
+    margin-bottom: 1rem;
+}
+
+.edu-item h4 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    color: var(--text-color);
+}
+
+/* Main Content Styles */
+.job-card {
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.job-title {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: var(--accent-secondary);
+    font-weight: 700;
+}
+
+.company {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    color: var(--accent-color);
+    font-style: italic;
+    margin-bottom: 0.5rem;
+    font-weight: 400;
+}
+
+.job-details {
+    list-style-type: none;
+    margin-left: 0.5rem;
+}
+
+.job-details li {
+    margin-bottom: 0.4rem;
+    position: relative;
+    padding-left: 1rem;
+}
+
+.job-details li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+}
+
+/* Footer & Print Button */
+.cv-footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: rgba(85, 107, 47, 0.1);
+    border-top: 1px solid var(--border-color);
+}
+
+#print-btn {
+    background-color: var(--accent-color);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+#print-btn:hover {
+    background-color: var(--accent-secondary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .sidebar {
+        border-right: none;
+        border-bottom: 1px dashed var(--border-color);
+        padding-right: 0;
+        padding-bottom: 2rem;
+        margin-bottom: 2rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    body {
+        background-color: white;
+        padding: 0;
+    }
+
+    .main-container {
+        box-shadow: none;
+        border: none;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .no-print {
+        display: none;
+    }
+
+    #canvas-container {
+        /* Optional: hide canvas on print if it causes issues, or keep it for style */
+        /* display: none; */ 
+        height: 100px; /* Reduce height for print */
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    .cv-header, .section-title {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
